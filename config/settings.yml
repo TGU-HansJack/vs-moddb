@@ -1,0 +1,11 @@
+plugins:
+  vs_moddb_enabled:
+    default: true
+    client: true
+  vs_moddb_cache_minutes:
+    default: 5
+  vs_moddb_http_timeout_seconds:
+    default: 10
+  vs_moddb_max_cards:
+    default: 12
+    client: true

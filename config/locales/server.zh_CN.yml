@@ -1,0 +1,6 @@
+zh_CN:
+  site_settings:
+    vs_moddb_enabled: "启用 VS ModDB 同源代理和话题模组卡片"
+    vs_moddb_cache_minutes: "上游 ModDB API 响应缓存时长（分钟）"
+    vs_moddb_http_timeout_seconds: "请求 ModDB API 的超时时间（秒）"
+    vs_moddb_max_cards: "首帖底部最多显示的模组卡片数量"

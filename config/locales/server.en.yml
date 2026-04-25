@@ -1,0 +1,6 @@
+en:
+  site_settings:
+    vs_moddb_enabled: "Enable VS ModDB proxy endpoints and topic cards"
+    vs_moddb_cache_minutes: "Cache TTL in minutes for upstream ModDB API responses"
+    vs_moddb_http_timeout_seconds: "HTTP timeout in seconds when requesting ModDB API"
+    vs_moddb_max_cards: "Maximum number of mod cards rendered under first post"
